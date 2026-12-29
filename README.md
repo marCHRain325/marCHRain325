@@ -109,6 +109,14 @@
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Chtml%2Ccss%2Ccpp%2Creact%2Cvue%2Cnodejs%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Clinux%2Cvscode%2Cmysql&perline=8&theme=light" />
     <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Chtml%2Ccss%2Ccpp%2Creact%2Cvue%2Cnodejs%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Clinux%2Cvscode%2Cmysql&perline=8&theme=dark" alt="技术栈图标" />
   </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/assets/ai-agents-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/assets/ai-agents-light.svg" />
+    <img src="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/assets/ai-agents-dark.svg" alt="AI Agent 工具链：Antigravity, Gemini, Claude Code, Codex, OpenClaw, MCP, Cursor, GitHub Copilot" />
+  </picture>
+  <br/>
+  <sub>🤖 AI Agents：Antigravity · Gemini · Claude Code · Codex · OpenClaw · MCP · Cursor · GitHub Copilot</sub>
 </div>
 
 ---
