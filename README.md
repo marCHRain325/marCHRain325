@@ -30,8 +30,8 @@
   <a href="https://github.com/marCHRain325?tab=followers">
     <img src="https://img.shields.io/github/followers/marCHRain325?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="GitHub Followers" />
   </a>
-  <a href="mailto:3052783431@qq.com">
-    <img src="https://img.shields.io/badge/Email-3052783431%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/marCHRain325/marCHRain325/issues">
+    <img src="https://img.shields.io/badge/%E8%81%94%E7%B3%BB%E6%88%91-GitHub_Issues-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="通过 GitHub Issues 联系我" />
   </a>
   <a href="https://edu.google.com/intl/ALL_us/learning-center/certifications/">
     <img src="https://img.shields.io/badge/Google-Gemini_Certified-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini Certified University Student" />
@@ -47,7 +47,7 @@
 - 🔭 **正在做**：Python 自动化工具、实用脚本与有趣的开源项目
 - 🌱 **学习中**：现代软件工程、AI 应用开发与全栈技术
 - 💬 **乐于交流**：Python 自动化、效率工具、开源协作与好玩的技术点子
-- 📫 **联系我**：[3052783431@qq.com](mailto:3052783431@qq.com)
+- 📫 **联系我**：欢迎通过 [GitHub Issues](https://github.com/marCHRain325/marCHRain325/issues) 留言交流
 - ⚡ **座右铭**：保持好奇，持续创造
 
 ---

@@ -30,8 +30,8 @@
   <a href="https://github.com/marCHRain325?tab=followers">
     <img src="https://img.shields.io/github/followers/marCHRain325?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="GitHub Followers" />
   </a>
-  <a href="mailto:3052783431@qq.com">
-    <img src="https://img.shields.io/badge/Email-3052783431%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/marCHRain325/marCHRain325/issues">
+    <img src="https://img.shields.io/badge/Contact-GitHub_Issues-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Contact via GitHub Issues" />
   </a>
   <a href="https://edu.google.com/intl/ALL_us/learning-center/certifications/">
     <img src="https://img.shields.io/badge/Google-Gemini_Certified-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini Certified University Student" />
@@ -47,7 +47,7 @@
 - 🔭 **Working on**: Python automation utilities, productivity scripts, and fun open-source side projects.
 - 🌱 **Learning**: Modern software engineering, AI-powered applications, and full-stack development.
 - 💬 **Ask me about**: Python automation, developer tools, open-source collaboration, and cool tech ideas.
-- 📫 **Reach me**: [3052783431@qq.com](mailto:3052783431@qq.com)
+- 📫 **Reach me**: Feel free to open a thread in [GitHub Issues](https://github.com/marCHRain325/marCHRain325/issues)
 - ⚡ **Motto**: *Stay curious, stay hungry, keep shipping.*
 
 ---
