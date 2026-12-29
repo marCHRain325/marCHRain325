@@ -56,6 +56,7 @@
 
 | 项目 | 简介 | 数据 |
 | :--- | :--- | :---: |
+| [**AgentNexus（灵枢）**](https://github.com/marCHRain325/AgentNexus) | 100% 本地优先的个人全域 AI 智能体中枢：统一检索 Antigravity / Codex / Claude Code / OpenClaw 记忆、跨 AI 交接胶囊、Skill 同步矩阵、5h 配额节奏与生态体检 | ![Stars](https://img.shields.io/github/stars/marCHRain325/AgentNexus?style=flat-square&color=f59e0b) ![Language](https://img.shields.io/github/languages/top/marCHRain325/AgentNexus?style=flat-square&color=0ea5e9) |
 | [**videoHelper-V6.0**](https://github.com/marCHRain325/videoHelper-V6.0) | 雨课堂视频自动学习助手（扫码登录版） | ![Stars](https://img.shields.io/github/stars/marCHRain325/videoHelper-V6.0?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/videoHelper-V6.0?style=flat-square&color=3776AB) |
 | [**yuketang-auto-reader**](https://github.com/marCHRain325/yuketang-auto-reader) | 雨课堂课件自动阅读器（正式版） | ![Stars](https://img.shields.io/github/stars/marCHRain325/yuketang-auto-reader?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/yuketang-auto-reader?style=flat-square&color=3776AB) |
 
