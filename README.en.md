@@ -49,18 +49,6 @@
 - 📫 **Reach me**: [3052783431@qq.com](mailto:3052783431@qq.com)
 - ⚡ **Motto**: *Stay curious, stay hungry, keep shipping.*
 
-```yaml
-# profile.yml
-name: "Zongcheng (marCHRain325)"
-location: "China (UTC+8)"
-languages: ["Chinese", "English"]
-focus:
-  - "Python & Automation Tools"
-  - "AI & Productivity"
-  - "Open Source Side Projects"
-status: "Coding & Exploring ✨"
-```
-
 ---
 
 ## 🌟 Featured Projects
