@@ -26,7 +26,7 @@
 
 <!-- ==================== PROFILE BADGES ==================== -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=marCHRain325&label=%E8%AE%BF%E5%AE%A2%E6%95%B0&color=0ea5e9&style=for-the-badge" alt="访客数" />
+  <img src="https://komarev.com/ghpvc/?username=marCHRain325&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/marCHRain325?tab=followers">
     <img src="https://img.shields.io/github/followers/marCHRain325?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="GitHub Followers" />
   </a>
