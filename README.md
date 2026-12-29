@@ -155,7 +155,7 @@ status: "Coding & Exploring ✨"
 
 ### 🔔 Recent GitHub Activity
 <!--START_SECTION:activity-->
-- ✨ 刚刚搭建了全新的 GitHub 个人主页，等待下一次开源动态自动同步！
+1. 🚀 Published release [videoHelper V6.0（雨课堂刷课助手）](https://github.com/marCHRain325/videoHelper-V6.0/releases/tag/V6.0) in [marCHRain325/videoHelper-V6.0](https://github.com/marCHRain325/videoHelper-V6.0)
 <!--END_SECTION:activity-->
 
 ### 📝 Latest Blog Posts
