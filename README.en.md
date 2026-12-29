@@ -55,6 +55,7 @@
 
 | Project | Description | Stats |
 | :--- | :--- | :---: |
+| [**AgentNexus**](https://github.com/marCHRain325/AgentNexus) | 100% local-first Personal Multi-Agent Command Center for Antigravity, Codex, Claude Code & OpenClaw: cross-AI memory search, handoff capsules, Skill sync matrix, 5h quota radar & system doctor | ![Stars](https://img.shields.io/github/stars/marCHRain325/AgentNexus?style=flat-square&color=f59e0b) ![Language](https://img.shields.io/github/languages/top/marCHRain325/AgentNexus?style=flat-square&color=0ea5e9) |
 | [**videoHelper-V6.0**](https://github.com/marCHRain325/videoHelper-V6.0) | Automated video learning helper for Yuketang with QR-code login | ![Stars](https://img.shields.io/github/stars/marCHRain325/videoHelper-V6.0?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/videoHelper-V6.0?style=flat-square&color=3776AB) |
 | [**yuketang-auto-reader**](https://github.com/marCHRain325/yuketang-auto-reader) | Automated courseware reader for Yuketang | ![Stars](https://img.shields.io/github/stars/marCHRain325/yuketang-auto-reader?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/yuketang-auto-reader?style=flat-square&color=3776AB) |
 
