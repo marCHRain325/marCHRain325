@@ -1,0 +1,188 @@
+<!-- ==================== HEADER BANNER ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=210&section=header&text=marCHRain325&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Automation%20%7C%20Explore&descAlignY=62&descSize=20" alt="Header Banner" />
+</div>
+
+<!-- ==================== LANGUAGE SWITCHER ==================== -->
+<div align="center">
+  <a href="https://github.com/marCHRain325">
+    <img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E5%88%87%E6%8D%A2-334155?style=for-the-badge" alt="切换至简体中文" />
+  </a>
+  <a href="https://github.com/marCHRain325/marCHRain325/blob/main/README.en.md">
+    <img src="https://img.shields.io/badge/English-Current-0ea5e9?style=for-the-badge" alt="English (Current)" />
+  </a>
+</div>
+
+<br/>
+
+<!-- ==================== TYPING SVG ==================== -->
+<div align="center">
+  <a href="https://github.com/marCHRain325">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=%F0%9F%91%8B+Hi+there%2C+I'm+marCHRain325!+Welcome+to+my+GitHub!;%F0%9F%90%8D+Python+Developer+%26+Automation+Tool+Builder;%E2%9C%A8+Turning+ideas+into+practical+tools+%26+clean+code;%F0%9F%8C%B1+Stay+curious%2C+keep+learning%2C+keep+shipping!" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- ==================== PROFILE BADGES ==================== -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=marCHRain325&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/marCHRain325?tab=followers">
+    <img src="https://img.shields.io/github/followers/marCHRain325?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="GitHub Followers" />
+  </a>
+  <a href="mailto:3052783431@qq.com">
+    <img src="https://img.shields.io/badge/Email-3052783431%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/marCHRain325">
+    <img src="https://img.shields.io/badge/Blog-Coming_Soon-10B981?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" />
+  </a>
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+- 👋 **Who am I**: Zongcheng (`marCHRain325`), a developer passionate about solving real-world problems with code and automation.
+- 🔭 **Working on**: Python automation utilities, productivity scripts, and fun open-source side projects.
+- 🌱 **Learning**: Modern software engineering, AI-powered applications, and full-stack development.
+- 💬 **Ask me about**: Python automation, developer tools, open-source collaboration, and cool tech ideas.
+- 📫 **Reach me**: [3052783431@qq.com](mailto:3052783431@qq.com)
+- ⚡ **Motto**: *Stay curious, stay hungry, keep shipping.*
+
+```yaml
+# profile.yml
+name: "Zongcheng (marCHRain325)"
+location: "China (UTC+8)"
+languages: ["Chinese", "English"]
+focus:
+  - "Python & Automation Tools"
+  - "AI & Productivity"
+  - "Open Source Side Projects"
+status: "Coding & Exploring ✨"
+```
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Stats |
+| :--- | :--- | :---: |
+| [**videoHelper-V6.0**](https://github.com/marCHRain325/videoHelper-V6.0) | Automated video learning helper for Yuketang with QR-code login | ![Stars](https://img.shields.io/github/stars/marCHRain325/videoHelper-V6.0?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/videoHelper-V6.0?style=flat-square&color=3776AB) |
+| [**yuketang-auto-reader**](https://github.com/marCHRain325/yuketang-auto-reader) | Automated courseware reader for Yuketang | ![Stars](https://img.shields.io/github/stars/marCHRain325/yuketang-auto-reader?style=flat-square&color=f59e0b) ![Python](https://img.shields.io/github/languages/top/marCHRain325/yuketang-auto-reader?style=flat-square&color=3776AB) |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Chtml%2Ccss%2Ccpp%2Creact%2Cvue%2Cnodejs%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Clinux%2Cvscode%2Cmysql&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Chtml%2Ccss%2Ccpp%2Creact%2Cvue%2Cnodejs%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Clinux%2Cvscode%2Cmysql&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Chtml%2Ccss%2Ccpp%2Creact%2Cvue%2Cnodejs%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Clinux%2Cvscode%2Cmysql&perline=8&theme=dark" alt="Tech Stack Icons" />
+  </picture>
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/marCHRain325/marCHRain325/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+## 🐱 My GitHub Pet
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/dist/pet.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/dist/pet-light.svg" />
+    <img alt="My GitHub Pet" src="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/dist/pet.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+## 📊 Live Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitcard-studio.creativecode.com.co/api/stats?username=marCHRain325&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitcard-studio.creativecode.com.co/api/stats?username=marCHRain325&theme=default" />
+    <img height="185" src="https://gitcard-studio.creativecode.com.co/api/stats?username=marCHRain325&theme=tokyonight" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=marCHRain325&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=marCHRain325&theme=default&hide_border=true" />
+    <img height="185" src="https://streak-stats.demolab.com?user=marCHRain325&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marCHRain325&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marCHRain325&theme=default" />
+    <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marCHRain325&theme=tokyonight" alt="GitHub Profile Summary" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marCHRain325&theme=tokyo-night&hide_border=true&area=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marCHRain325&theme=github-compact&hide_border=true&area=true" />
+    <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=marCHRain325&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  </picture>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitcard-studio.creativecode.com.co/api/trophies?username=marCHRain325&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitcard-studio.creativecode.com.co/api/trophies?username=marCHRain325&theme=default" />
+    <img width="92%" src="https://gitcard-studio.creativecode.com.co/api/trophies?username=marCHRain325&theme=tokyonight" alt="GitHub Trophies" />
+  </picture>
+</div>
+
+---
+
+## ⚡ Recent Activity & Blog Posts
+
+### 🔔 Recent GitHub Activity
+<!--START_SECTION:activity-->
+1. 🚀 Published release [videoHelper V6.0（雨课堂刷课助手）](https://github.com/marCHRain325/videoHelper-V6.0/releases/tag/V6.0) in [marCHRain325/videoHelper-V6.0](https://github.com/marCHRain325/videoHelper-V6.0)
+<!--END_SECTION:activity-->
+
+### 📝 Latest Blog Posts
+<!-- Configure your RSS feed in .github/workflows/blog-post.yml to auto-sync posts here -->
+<!-- BLOG-POST-LIST:START -->
+- 📌 Add your RSS feed URL in `.github/workflows/blog-post.yml` to automatically sync your latest articles here.
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+## 💡 Random Dev Quote
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  </picture>
+</div>
+
+<!-- ==================== FOOTER BANNER ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer Banner" />
+</div>

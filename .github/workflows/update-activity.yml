@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    name: Update README with recent GitHub activity
+    name: Update READMEs with recent GitHub activity
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -20,11 +20,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update README with recent activity
+      - name: Update README.md (Chinese) with recent activity
         uses: jamesgeorge007/github-activity-readme@master
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
+          TARGET_FILE: README.md
           MAX_LINES: 5
           COMMIT_NAME: "github-actions[bot]"
-          COMMIT_MSG: "⚡ Update README with recent GitHub activity"
+          COMMIT_MSG: "⚡ Update README.md with recent GitHub activity"
+
+      - name: Update README.en.md (English) with recent activity
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          TARGET_FILE: README.en.md
+          MAX_LINES: 5
+          COMMIT_NAME: "github-actions[bot]"
+          COMMIT_MSG: "⚡ Update README.en.md with recent GitHub activity"

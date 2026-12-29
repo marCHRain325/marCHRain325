@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   update-readme-with-blog:
-    name: Update README with latest blog posts
+    name: Update READMEs with latest blog posts
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -19,11 +19,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Pull latest posts from RSS feed
+      - name: Pull latest posts into README.md (Chinese)
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           # 将下方替换为你的个人博客 / 掘金 / 知乎 / Dev.to / Medium 等 RSS 链接（支持逗号分隔多个）
-          # 例如: "https://your-blog.com/rss.xml,https://dev.to/feed/yourname"
           feed_list: "https://github.blog/feed/"
+          readme_path: "./README.md"
           max_post_count: 5
-          commit_message: "📝 Update README with latest blog posts"
+          commit_message: "📝 Update README.md with latest blog posts"
+
+      - name: Pull latest posts into README.en.md (English)
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://github.blog/feed/"
+          readme_path: "./README.en.md"
+          max_post_count: 5
+          commit_message: "📝 Update README.en.md with latest blog posts"
