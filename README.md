@@ -33,9 +33,8 @@
   <a href="mailto:3052783431@qq.com">
     <img src="https://img.shields.io/badge/Email-3052783431%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- 有个人博客或社交主页后，可替换下方链接 -->
-  <a href="https://github.com/marCHRain325">
-    <img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-%E7%AD%B9%E5%A4%87%E4%B8%AD-10B981?style=for-the-badge&logo=rss&logoColor=white" alt="博客" />
+  <a href="https://edu.google.com/intl/ALL_us/learning-center/certifications/">
+    <img src="https://img.shields.io/badge/Google-Gemini_Certified-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini Certified University Student" />
   </a>
 </div>
 
@@ -44,11 +43,50 @@
 ## 🧑‍💻 关于我
 
 - 👋 **我是谁**：宗城（`marCHRain325`），热爱用代码解决实际问题与打造效率工具
+- 🎓 **官方认证**：[Google for Education — Gemini Certified University Student](https://edu.google.com/intl/ALL_us/learning-center/certifications/)（2026–2029）
 - 🔭 **正在做**：Python 自动化工具、实用脚本与有趣的开源项目
 - 🌱 **学习中**：现代软件工程、AI 应用开发与全栈技术
 - 💬 **乐于交流**：Python 自动化、效率工具、开源协作与好玩的技术点子
 - 📫 **联系我**：[3052783431@qq.com](mailto:3052783431@qq.com)
 - ⚡ **座右铭**：保持好奇，持续创造
+
+---
+
+## 🎓 认证与授权
+
+<table>
+  <tr>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://edu.google.com/intl/ALL_us/learning-center/certifications/">
+        <img src="https://raw.githubusercontent.com/marCHRain325/marCHRain325/main/assets/gemini-certificate.png" alt="Gemini Certified University Student 认证证书（姓名已打码）" width="100%" />
+      </a>
+    </td>
+    <td width="56%" valign="middle">
+      <h3>
+        <a href="https://edu.google.com/intl/ALL_us/learning-center/certifications/">
+          Gemini Certified University Student
+        </a>
+      </h3>
+      <p>
+        <a href="https://edu.google.com/">
+          <img src="https://img.shields.io/badge/Issuer-Google_for_Education-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google for Education" />
+        </a>
+        <img src="https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%B7%B2%E8%AE%A4%E8%AF%81-10B981?style=flat-square" alt="已认证" />
+        <img src="https://img.shields.io/badge/Standard-W3C_VC_v2_%7C_OpenBadges_v3.0-6366f1?style=flat-square" alt="W3C VC v2 & OpenBadges v3.0" />
+      </p>
+      <ul>
+        <li><b>持证人</b>：<code>marCHRain325</code>（宗城，证书姓名已打码）</li>
+        <li><b>签发机构</b>：<a href="https://edu.google.com/">Google for Education</a></li>
+        <li><b>有效期</b>：<code>2026-12-28</code> 至 <code>2029-12-28</code>（3 年）</li>
+        <li><b>凭证标准</b>：W3C Verifiable Credentials v2 · OpenBadges v3.0</li>
+        <li><b>数字签章</b>：<code>EdDSA (eddsa-rdfc-2022)</code> · Accredible DID 签发</li>
+      </ul>
+      <p>
+        <sub>🔒 出于隐私保护，已对证书姓名做打码处理并隐藏直连核验链接；如需核验官方凭证，欢迎通过邮件联系。</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -148,18 +186,11 @@
 
 ---
 
-## ⚡ 近期动态与文章
+## ⚡ 近期开源动态
 
-### 🔔 近期开源动态
 <!--START_SECTION:activity-->
 1. 🚀 Published release [videoHelper V6.0（雨课堂刷课助手）](https://github.com/marCHRain325/videoHelper-V6.0/releases/tag/V6.0) in [marCHRain325/videoHelper-V6.0](https://github.com/marCHRain325/videoHelper-V6.0)
 <!--END_SECTION:activity-->
-
-### 📝 最新博客文章
-<!-- 在 .github/workflows/blog-post.yml 中填入你的 RSS 链接即可自动更新下方列表 -->
-<!-- BLOG-POST-LIST:START -->
-- 📌 在 `.github/workflows/blog-post.yml` 中配置你的博客 RSS 链接后，最新文章会自动同步到这里。
-<!-- BLOG-POST-LIST:END -->
 
 ---
 

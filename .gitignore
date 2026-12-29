@@ -1,4 +1,6 @@
-# Local preview & OS files (keep your GitHub profile repo clean)
+# Local preview, private raw credentials & OS files (keep your GitHub profile repo clean)
 preview.html
+credentials/
+credential-*.json
 .DS_Store
 Thumbs.db
