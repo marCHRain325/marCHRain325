@@ -1,0 +1,4 @@
+# Local preview & OS files (keep your GitHub profile repo clean)
+preview.html
+.DS_Store
+Thumbs.db

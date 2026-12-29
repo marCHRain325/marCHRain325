@@ -1,0 +1,30 @@
+name: Update Recent GitHub Activity
+
+on:
+  # 每 6 小时自动同步近期公开活动
+  schedule:
+    - cron: "15 */6 * * *"
+  # 支持在 GitHub Actions 页面手动一键运行
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Update README with recent GitHub activity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README with recent activity
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5
+          COMMIT_NAME: "github-actions[bot]"
+          COMMIT_MSG: "⚡ Update README with recent GitHub activity"

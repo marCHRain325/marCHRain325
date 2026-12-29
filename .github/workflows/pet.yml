@@ -1,0 +1,27 @@
+name: Update YourTomo GitHub Pet
+
+on:
+  # 每 6 小时更新一次电子宠物状态
+  schedule:
+    - cron: "23 */6 * * *"
+  # 支持在 GitHub Actions 页面手动一键运行
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Render YourTomo animated pet SVG
+        uses: knowprasad/YourTomo@main
+        with:
+          username: ${{ github.repository_owner }}
+          # 东八区 (UTC+8 = 480 分钟)
+          timezone-offset-minutes: "480"
